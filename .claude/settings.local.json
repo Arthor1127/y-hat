@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/nico/.claude/skills/**)",
+      "Bash(uv venv *)",
+      "Bash(uv pip *)",
+      "Bash(~/.claude/skills/claude-skill-pdf-to-markdown-main/.venv/bin/python *)"
+    ]
+  },
+  "prefersReducedMotion": true
+}
